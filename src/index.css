@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import "animate.css";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.shimmer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  font-family: inherit;
+  gap: 12px;
+}
+
+.form-heading {
+  margin-bottom: 10px;
+}
+
+.form-field {
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  padding: 0.6em;
+  background-color: #171717;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #ccd6f6;
+  padding: 10px;
+}
+
+.sendMessage-btn {
+  cursor: pointer;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: #64ffda;
+  font-weight: bold;
+  border: 1px solid #64ffda;
+  transition: 0.3s;
+}
+
+.sendMessage-btn:hover {
+  background-color: #64ffda;
+  color: black;
+}
+
+.form-card1 {
+  background-image: linear-gradient(163deg, #64ffda 0%, #64ffda 100%);
+  border-radius: 22px;
+  transition: 0.3s;
+}
+
+.form-card1:hover {
+  box-shadow: 0 0 30px rgba(100, 255, 218, 0.3);
+}
+
+.form-card2:hover {
+  transform: scale(0.98);
+  border-radius: 20px;
+}
+
+.card {
+  background-image: linear-gradient(163deg, #00ff75 0%, #3700ff 100%);
+  border-radius: 22px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 0 30px rgba(0, 255, 117, 0.3);
+}
+
+.card2:hover {
+  transform: scale(0.98);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+  background: #171717;
+  border-radius: 25px;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 25px;
+  background: #171717;
+  box-shadow: inset 2px 5px 10px black;
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: white;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.button1,
+.button2,
+.button3 {
+  padding: 10px;
+  border-radius: 6px;
+  background: #252525;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.button1:hover,
+.button2:hover {
+  background: #64ffda;
+}
+
+.button3:hover {
+  background: cornflowerblue;
+}
